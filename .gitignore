@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node.js
+node_modules
+dist
+dist-ssr
+*.local
+
+# Testing
+coverage
+*.lcov
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# dotenv environment variables
+.env
+.env.*.local
+
+# Frontend (Vite/React)
+*.tsbuildinfo
+
+# Backend (.NET)
+bin/
+obj/
+*.user
+*.dbmdl
+*.jfm
+*.pdb
+*.cache
+*.log
+*.vs/
+
+# EF Core Migrations snapshots (opcional, si no quieres versionarlas)
+# Migrations/
+
+# SQL Server
+*.mdf
+*.ldf
